@@ -1,0 +1,64 @@
+Date: Mon, 30 Nov 2026 13:21:43 -0300
+From: juan <juan@juanmeleiro.mat.br>
+To: agora-official@agoranomic.org
+Subject: [Absurdor] The State of the Absurd (2026w48)
+Message-ID: <aw2ikzO2L6EUMXuk@grimnir.tailnet.juanmeleiro.mat.br>
+MIME-Version: 1.0
+Content-Type: text/plain
+Content-Disposition: inline
+X-Mutt-Resume-Draft: 1
+
+======================================================================
+absurdor: juan      The State of the Absurd       2026-11-30 01:25 UTC                     
+======================================================================
+
+            #####     _/
+           #######   /
+          #########  /
+         |#########_/                 The Boulder
+        /  #######/                      is at 12
+       /_   #####/                     Its Slope is 3
+      / /O_/   /
+      | /_    /                 It has been at 217
+      /_/\.  /                  Moving as fast as 8
+     //  // _/
+    /‘  /‘_/
+   /  __`/
+   `_/
+   /
+
+----------------------------------------------------------------------
+LATEST EVENTS
+
+[2026-11-25 15:08:28 +0000] Reported boulder at height 6 and slope at 2
+[2026-11-28 19:35:34 +0000] ais523 pushed the boulder
+[2026-11-30 01:20:10 +0000] taukeys pushed the boulder
+[2026-11-30 01:25:13 +0000] ais523 pushed the boulder
+
+----------------------------------------------------------------------
+TOP RECENT PUSHERS (with exponential decay!)
+
+#1  0.972 ============================= ais523
+#2  0.583 ================= taukeys
+#3  0.550 ================ msh210
+#4  0.425 ============ Galle
+#5  0.279 ======== Murphy
+#6  0.130 === pizza723
+#7  0.046 = Edward Murphy
+#8  0.035 = Cosmo
+
+(The score is the average over all half-lifes of the scores obtained by
+each push contributing 1 with exponential decay with that half-life,
+rounding the time using which week it happened on.)
+
+----------------------------------------------------------------------
+THE VEBLEN
+
+          The Veblen
+          is owned by msh210
+          and costs 21 spendies
+
+----------------------------------------------------------------------
+Do you have any suggestions on what I should put on the report?
+Send them to me!
+======================================================================
